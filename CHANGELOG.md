@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/gravity-ui/react-unipika/compare/v0.8.1...v0.8.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* configure trusted publishing ([9578363](https://github.com/gravity-ui/react-unipika/commit/95783637027092d7def0df64d5ce14bd03683b4d))
+
 ## [0.8.1](https://github.com/gravity-ui/react-unipika/compare/v0.8.0...v0.8.1) (2026-07-03)
 
 
