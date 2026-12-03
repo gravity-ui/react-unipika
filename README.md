@@ -111,3 +111,4 @@ See more examples in [storybook](https://preview.yandexcloud.dev/react-unipika).
 | `maxStringSize`     | `number`  | -        | Maximum string length to display before truncating |
 | `omitStructNull`    | `boolean` | -        | Omit null values in structures                     |
 | `treatValAsData`    | `boolean` | -        | Treat values as data                               |
+
