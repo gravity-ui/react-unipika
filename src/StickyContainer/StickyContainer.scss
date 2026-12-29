@@ -9,6 +9,7 @@
 
         top: var(--g-ru-sticky-container-top);
 
-        border-bottom: 1px solid var(--g-color-line-generic);
+        // Keep the divider from changing the toolbar height and shifting virtualized rows.
+        box-shadow: 0 1px 0 var(--g-color-line-generic);
     }
 }
