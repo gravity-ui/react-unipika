@@ -21,6 +21,9 @@ $ npm install @gravity-ui/react-unipika
 
 Depending on your package manager you may need to install `peerDependencies` manually.
 
+Requires React 18 or 19, `@gravity-ui/uikit` 8, and `@gravity-ui/table` 2.
+Wrap your application in UIKit's `Provider` to configure the theme and component contexts.
+
 ## Usage
 
 The library provides two entry points depending on your scrolling needs:
@@ -111,4 +114,3 @@ See more examples in [storybook](https://preview.yandexcloud.dev/react-unipika).
 | `maxStringSize`     | `number`  | -        | Maximum string length to display before truncating |
 | `omitStructNull`    | `boolean` | -        | Omit null values in structures                     |
 | `treatValAsData`    | `boolean` | -        | Treat values as data                               |
-

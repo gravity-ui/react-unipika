@@ -22,11 +22,18 @@ export function FullValueDialog(props: FullValueDialogProps) {
     const [type, setType] = useState<'raw' | 'parsed'>('parsed');
 
     return (
-        <Dialog open={true} onClose={onClose}>
+        <Dialog
+            open={true}
+            onOpenChange={(open) => {
+                if (!open) {
+                    onClose();
+                }
+            }}
+        >
             <Dialog.Header caption={i18n('full-value_title')} />
             <Dialog.Divider />
             <Dialog.Body>
-                <Flex direction="column" gap={2} width="70vw" maxHeight="80vh">
+                <Flex direction="column" gap="spacing-2" width="70vw" maxHeight="80vh">
                     <SegmentedRadioGroup
                         className={block('full-value-radio-buttons')}
                         options={[

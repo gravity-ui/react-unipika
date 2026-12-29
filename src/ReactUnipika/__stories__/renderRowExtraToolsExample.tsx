@@ -9,7 +9,7 @@ export const renderRowExtraToolsExample: RenderRowExtraTools = ({value}) => {
     }
 
     return (
-        <Flex gap={1}>
+        <Flex gap="spacing-1">
             <Button size="xs">
                 <Icon data={Copy} size={12} />
             </Button>
