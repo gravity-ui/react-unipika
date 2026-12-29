@@ -13,7 +13,7 @@ export interface TableProps {
     filter: string;
     onToggleCollapse: (path: UnipikaFlattenTreePath) => void;
     onShowFullText: (index: number) => void;
-    scrollToRef: React.RefObject<null | {scrollToIndex(index: number): void}>;
+    scrollToRef: React.MutableRefObject<null | {scrollToIndex(index: number): void}>;
     collapseIconType?: CollapseIconType;
     showContainerSize?: boolean;
     renderRowExtraTools?: RenderRowExtraTools;

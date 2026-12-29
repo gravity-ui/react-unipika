@@ -4,17 +4,15 @@ import type {Preview, Decorator} from '@storybook/react';
 import '@gravity-ui/uikit/styles/styles.scss';
 import '@gravity-ui/unipika/styles/unipika.scss';
 
-import {ThemeProvider, MobileProvider, configure as uikitConfigure} from '@gravity-ui/uikit';
+import {Provider, configure as uikitConfigure} from '@gravity-ui/uikit';
 import {configure} from '../src/configure';
 
 export const withContextProvider: Decorator = (StoryItem, context) => {
     return (
         <React.StrictMode>
-            <ThemeProvider theme={context.globals.theme}>
-                <MobileProvider>
-                    <StoryItem {...context} />
-                </MobileProvider>
-            </ThemeProvider>
+            <Provider theme={context.globals.theme}>
+                <StoryItem {...context} />
+            </Provider>
         </React.StrictMode>
     );
 };

@@ -214,9 +214,9 @@ test('ReactUnipika: check virtualization', async ({mount, expectScreenshot, page
     // Count initial rendered rows
     const initialRowCount = await page.locator('.gt-table__row').count();
 
-    // Verify that exactly 21 rows are rendered (virtualization working)
-    if (initialRowCount !== 21) {
-        throw new Error(`Initially expected 21 rendered rows, but found ${initialRowCount}`);
+    // The virtualizer measures the 300px client height: 15 rows plus 5 overscan rows.
+    if (initialRowCount !== 20) {
+        throw new Error(`Initially expected 20 rendered rows, but found ${initialRowCount}`);
     }
 
     await expectScreenshot({component: page});

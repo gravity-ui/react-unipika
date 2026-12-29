@@ -51,7 +51,7 @@ export const StructuredYsonToolbar: React.FC<StructuredYsonToolbarProps> = ({
 
     const renderFilter = () => {
         return (
-            <Flex gap={1} alignItems="center">
+            <Flex gap="spacing-1" alignItems="center">
                 <TextInput
                     controlRef={searchRef}
                     hasClear
@@ -106,7 +106,7 @@ export const StructuredYsonToolbar: React.FC<StructuredYsonToolbarProps> = ({
                 {
                     name: 'buttons',
                     node: (
-                        <Flex gap={2} wrap="nowrap">
+                        <Flex gap="spacing-2" wrap="nowrap">
                             <ActionTooltip title={i18n('action_expand-all')}>
                                 <Button
                                     view="outlined"
