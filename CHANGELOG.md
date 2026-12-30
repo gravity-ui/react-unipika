@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.9.0](https://github.com/gravity-ui/react-unipika/compare/v0.8.3...v0.9.0) (2026-12-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* migrate to UIKit 8
+
+### Features
+
+* migrate to UIKit 8 ([1c7fffe](https://github.com/gravity-ui/react-unipika/commit/1c7fffeaf501cbdbc2a2b357d537c9e5405c69af))
+
+
+### Bug Fixes
+
+* stabilize scrolling and update UIKit 8 snapshots ([f89aa87](https://github.com/gravity-ui/react-unipika/commit/f89aa8710ff7988b590b819a29148fceeadf4b30))
+
 ## [0.8.3](https://github.com/gravity-ui/react-unipika/compare/v0.8.2...v0.8.3) (2026-12-03)
 
 
